@@ -1,4 +1,5 @@
 # ClawHub Skill Ecosystem Analysis
+[huggingface](https://huggingface.co/datasets/tomhu/ClawSkills) | [paper](./clawhub_skill_paper.pdf)
 
 This repository contains a data-analysis and modeling pipeline for studying public skill ecosystems, with a focus on ClawHub / OpenClaw skills. The project covers four major directions:
 
